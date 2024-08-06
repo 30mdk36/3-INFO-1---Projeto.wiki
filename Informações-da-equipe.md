@@ -1,3 +1,0 @@
-Fulano
-Ciclano
-Beltrano
