@@ -1,9 +1,9 @@
 Projeto Laboratório Web
 
-**Site para divulgar o Café Macaubas**
+# **Site para divulgar o Café Macaubas**
 
 **Levantamento dos requisitos Funcionais**
-Valor: 3 pontos
+**Valor: 3 pontos**
 
 Criar uma tabela com os requisitos funcionais do sistema, utilize  o exemplo abaixo como base.
 
