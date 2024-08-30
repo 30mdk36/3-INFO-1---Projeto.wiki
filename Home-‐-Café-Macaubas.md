@@ -11,5 +11,13 @@ Criar uma tabela com os requisitos funcionais do sistema, utilize  o exemplo aba
 | ID  | Descrição | Entrada  | Saída | Pré-Condições|
 | --- | --------- | -------- | ----- | ------------ |
 | FR-01  | Cadastro de Usuário  | Nome, email,senha  | Conta de usuário criada  | O sistema deve estar online. |
+
+
+Criar uma tabela com os requisitos NÃO FUNCIONAIS do sistema, utilize  o exemplo abaixo como base.
+
+
+| Tipo | Descrição |
+| ----- | ------------ |
+| Segurança  | Autenticação,  autorização,  criptografia  | 
  
  
